@@ -1,0 +1,13 @@
+---
+name: publier
+description: Vérifie puis met en ligne le site du dossier ouvert. À utiliser pour « publie », « mets en ligne », ou « prépare la publication ».
+---
+1. Lance `node "${CLAUDE_PLUGIN_ROOT}/scripts/site.mjs" verifier`. S'il y a des erreurs, corrige-les.
+2. Liste en français simple ce qui n'est pas prêt : informations manquantes, téléphone d'exemple, image trop lourde, mentions légales. Demande les vraies valeurs.
+3. Si la personne voulait seulement préparer, arrête-toi là. Sinon, dis quel site part en ligne et obtiens son accord si elle ne vient pas de le donner.
+4. Trouve l'identifiant dans `.site.json`, appelle `preparer_publication`, puis tout de suite :
+   `node "${CLAUDE_PLUGIN_ROOT}/scripts/site.mjs" envoyer "<lien>"`
+   Pour un site d'entraînement avec des informations d'exemple, demande confirmation, puis ajoute `--essai` à la fin.
+5. Donne l'adresse et rappelle les deux vérifications à faire à la main : appeler le numéro depuis le site, et relire les prix.
+
+Si l'envoi répond que l'équipe a modifié le site, suis l'étape 2 de la skill modifier-site. Le lien d'envoi ne sert qu'une fois : en cas d'échec, corrige puis demande-en un nouveau.

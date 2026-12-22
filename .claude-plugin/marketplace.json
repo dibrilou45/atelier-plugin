@@ -1,0 +1,1 @@
+{ "name": "atelier", "owner": { "name": "Twenty Consultancy" }, "metadata": { "description": "Créer, publier et vendre des sites vitrines avec Claude" }, "plugins": [ { "name": "atelier-site", "source": "./plugins/atelier-site", "description": "Modèles par métier, publication, nom de domaine, prospection et trame de vente" } ] }
