@@ -1,4 +1,4 @@
-# ClaudeCode.biz, le plugin Claude Code pour publier et vendre des sites
+# Atelier20, le plugin Claude Code pour publier et vendre des sites
 
 Deux choses, en parlant à Claude :
 
@@ -9,13 +9,13 @@ Deux choses, en parlant à Claude :
 /plugin install atelier-site --marketplace dibrilou45/atelier-plugin
 ```
 
-1. Créez un compte gratuit sur [claudecode.biz](https://claudecode.biz/?de=github), sans carte bancaire.
+1. Créez un compte gratuit sur [atelier20.io](https://atelier20.io/?de=github), sans carte bancaire.
 2. Créez une clé dans **Mon compte**, puis donnez-la au plugin quand Claude Code la demande.
 3. Dites « Publie ce site » ou « Trouve 10 restaurants sans site à Paris 13 ».
 
-Il faut un abonnement Claude payant et Node.js 18 ou plus. Les formules et leurs limites sont sur [la page des prix](https://claudecode.biz/#offres).
+Il faut un abonnement Claude payant et Node.js 18 ou plus. Les formules et leurs limites sont sur [la page des prix](https://atelier20.io/#offres).
 
-Agents : tout est résumé dans [llms.txt](https://claudecode.biz/llms.txt).
+Agents : tout est résumé dans [llms.txt](https://atelier20.io/llms.txt).
 
 ## English
 

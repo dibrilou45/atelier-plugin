@@ -1,6 +1,6 @@
 {
   "name": "atelier-site",
-  "version": "1.3.2",
+  "version": "1.3.3",
   "description": "Met un site en ligne en une phrase (hébergement, HTTPS, domaine) et trouve des commerces sans site à qui le vendre",
   "author": {
     "name": "Twenty Consultancy"
@@ -14,7 +14,7 @@
       "required": true
     }
   },
-  "homepage": "https://claudecode.biz",
+  "homepage": "https://atelier20.io",
   "repository": "https://github.com/dibrilou45/atelier-plugin",
   "keywords": [
     "deploy",

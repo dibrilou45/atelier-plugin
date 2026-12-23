@@ -2,7 +2,7 @@
   "mcpServers": {
     "atelier": {
       "type": "http",
-      "url": "https://app.claudecode.biz/mcp",
+      "url": "https://app.atelier20.io/mcp",
       "headers": {
         "Authorization": "Bearer ${user_config.cle}"
       }
