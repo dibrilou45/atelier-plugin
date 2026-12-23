@@ -11,7 +11,7 @@ Deux choses, en parlant à Claude :
 
 1. Créez un compte gratuit sur [claudecode.biz](https://claudecode.biz/?de=github), sans carte bancaire.
 2. Créez une clé dans **Mon compte**, puis donnez-la au plugin quand Claude Code la demande.
-3. Dites « Publie ce site » ou « Trouve 10 restaurants sans site à Montargis ».
+3. Dites « Publie ce site » ou « Trouve 10 restaurants sans site à Paris 13 ».
 
 Il faut un abonnement Claude payant et Node.js 18 ou plus. Les formules et leurs limites sont sur [la page des prix](https://claudecode.biz/#offres).
 
