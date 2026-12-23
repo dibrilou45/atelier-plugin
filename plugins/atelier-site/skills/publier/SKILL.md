@@ -11,4 +11,4 @@ description: Vérifie puis met en ligne le site du dossier ouvert. À utiliser p
 5. Si le site a été préparé pour un prospect, propose d'écrire maintenant le message au commerce avec ce lien (skill prospection, étape 7).
 6. Donne l'adresse et rappelle les deux vérifications à faire à la main : appeler le numéro depuis le site, et relire les prix.
 
-Si l'envoi répond que l'équipe a modifié le site, suis l'étape 2 de la skill modifier-site. Le lien d'envoi ne sert qu'une fois : en cas d'échec, corrige puis demande-en un nouveau.
+Si l'envoi répond que le site a été modifié par l'équipe ou sur Atelier20, suis l'étape 2 de la skill modifier-site. Le lien d'envoi ne sert qu'une fois : en cas d'échec, corrige puis demande-en un nouveau.

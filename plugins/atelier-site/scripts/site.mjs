@@ -9,7 +9,7 @@ if (!['telecharger', 'recuperer', 'envoyer', 'verifier'].includes(action) || (ac
 if (action === 'telecharger') {
   const d = await appel(), base = path.resolve(dir || d.dossier); if (fs.existsSync(base) && fs.readdirSync(base).length) sortir(`Le dossier ${base} existe déjà et n'est pas vide. Rien n'a été écrit.`);
   for (const [f, b] of Object.entries(d.fichiers)) { const x = path.resolve(base, f); if (!x.startsWith(base + path.sep)) sortir('Fichier refusé : ' + f); fs.mkdirSync(path.dirname(x), { recursive: true }); fs.writeFileSync(x, Buffer.from(b, 'base64')); }
-  fs.writeFileSync(suivi(base), JSON.stringify({ site: d.site, version: 0 })); console.log(`Modèle installé dans ${base} (site ${d.site})`);
+  fs.writeFileSync(suivi(base), JSON.stringify({ site: d.site, version: d.version || 0 })); console.log(`Modèle installé dans ${base} (site ${d.site})`);
 } else {
   const base = path.resolve((action === 'verifier' ? lien : dir) || '.'); if (!fs.existsSync(path.join(base, 'contenu.json'))) sortir('Ouvrez d’abord le dossier du site : contenu.json est introuvable ici.');
   const s = fs.existsSync(suivi(base)) ? JSON.parse(fs.readFileSync(suivi(base))) : { version: 0 };

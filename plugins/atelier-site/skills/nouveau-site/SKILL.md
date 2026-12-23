@@ -6,7 +6,7 @@ La personne ne code pas. Parle français simple, au vouvoiement, une étape à l
 
 1. Vérifie que Node.js est installé (`node --version`, 18 ou plus). Sinon, explique : télécharger la version LTS sur nodejs.org, l'installer, puis rouvrir l'application. Attends.
 2. Appelle `modeles`. Si le modèle et l'ambiance sont déjà donnés, garde-les. Sinon, propose le modèle le plus proche du métier et laisse choisir l'ambiance.
-3. Si la phrase cite un prospect, appelle `mes_prospects` avec son `id` : tu as le nom, l'adresse, la ville, le téléphone et l'e-mail. Ne les redemande pas. Sinon, demande le nom du commerce. Puis appelle `creer_site`. N'appelle cet outil qu'une fois par site : chaque appel utilise une place de l'abonnement.
+3. Si la phrase cite un prospect, appelle `mes_prospects` avec son `id` : tu as le nom, l'adresse, la ville, le téléphone et l'e-mail. Ne les redemande pas. Sinon, demande le nom du commerce. Si le site de ce commerce existe déjà, suis la skill modifier-site. Sinon, appelle `creer_site`, avec `prospect` si la phrase en cite un. N'appelle cet outil qu'une fois par site : chaque appel utilise une place de l'abonnement.
 4. Télécharge le modèle dans un sous-dossier du dossier ouvert :
    `node "${CLAUDE_PLUGIN_ROOT}/scripts/site.mjs" telecharger "<lien>"`
 5. Lis le `CLAUDE.md` du dossier créé et suis-le.

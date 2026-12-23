@@ -26,7 +26,7 @@ Le plugin ne marche ni dans l'onglet Chat, ni dans une session cloud.
 2. Dans l'app, appuyez sur « Relier Claude ». Dans un terminal, créez une clé dans **Mon compte** et donnez-la quand elle est demandée.
 3. Dites « Publie ce site » ou « Trouve 10 restaurants sans site à Paris 13 ».
 
-Il faut un abonnement Claude payant et Node.js 18 ou plus. Les formules et leurs limites sont sur [la page des prix](https://atelier20.io/#offres).
+Il faut un abonnement Claude payant, Claude Code 2.1.292 ou plus récent et Node.js 18 ou plus. La commande `/plugin` se tape dans un terminal : dans l'app, collez le texte ci-dessus. Les formules et leurs limites sont sur [la page des prix](https://atelier20.io/#offres).
 
 Agents : tout est résumé dans [llms.txt](https://atelier20.io/llms.txt).
 
