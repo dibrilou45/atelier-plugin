@@ -8,6 +8,7 @@ description: Vérifie puis met en ligne le site du dossier ouvert. À utiliser p
 4. Trouve l'identifiant dans `.site.json`, appelle `preparer_publication`, puis tout de suite :
    `node "${CLAUDE_PLUGIN_ROOT}/scripts/site.mjs" envoyer "<lien>"`
    Pour un site d'entraînement avec des informations d'exemple, demande confirmation, puis ajoute `--essai` à la fin.
-5. Donne l'adresse et rappelle les deux vérifications à faire à la main : appeler le numéro depuis le site, et relire les prix.
+5. Si le site a été préparé pour un prospect, propose d'écrire maintenant le message au commerce avec ce lien (skill prospection, étape 7).
+6. Donne l'adresse et rappelle les deux vérifications à faire à la main : appeler le numéro depuis le site, et relire les prix.
 
 Si l'envoi répond que l'équipe a modifié le site, suis l'étape 2 de la skill modifier-site. Le lien d'envoi ne sert qu'une fois : en cas d'échec, corrige puis demande-en un nouveau.
