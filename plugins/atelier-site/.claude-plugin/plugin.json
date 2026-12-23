@@ -1,6 +1,7 @@
 {
   "name": "atelier-site",
-  "version": "1.3.3",
+  "displayName": "Atelier20",
+  "version": "1.4.0",
   "description": "Met un site en ligne en une phrase (hébergement, HTTPS, domaine) et trouve des commerces sans site à qui le vendre",
   "author": {
     "name": "Twenty Consultancy"
@@ -25,5 +26,6 @@
     "prospecting",
     "local-business",
     "france"
-  ]
+  ],
+  "license": "SEE LICENSE IN LICENSE"
 }
