@@ -1,1 +1,16 @@
-{ "name": "atelier", "owner": { "name": "Twenty Consultancy" }, "metadata": { "description": "Créer, publier et vendre des sites vitrines avec Claude" }, "plugins": [ { "name": "atelier-site", "source": "./plugins/atelier-site", "description": "Modèles par métier, publication, nom de domaine, prospection et trame de vente" } ] }
+{
+  "name": "atelier",
+  "owner": {
+    "name": "Twenty Consultancy"
+  },
+  "metadata": {
+    "description": "ClaudeCode.biz : publier des sites et trouver des clients avec Claude"
+  },
+  "plugins": [
+    {
+      "name": "atelier-site",
+      "source": "./plugins/atelier-site",
+      "description": "Met un site en ligne en une phrase (hébergement, HTTPS, domaine) et trouve des commerces sans site à qui le vendre"
+    }
+  ]
+}
