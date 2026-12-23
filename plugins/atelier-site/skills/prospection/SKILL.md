@@ -1,11 +1,14 @@
 ---
 name: prospection
-description: Aide à trouver des commerces et cabinets locaux sans site ou avec un site daté, et prépare un message personnalisé pour chacun. À utiliser pour « trouve-moi des clients » ou « prépare ma prospection ».
+description: Trouve des commerces et cabinets locaux sans site ou avec un site à refaire, prépare un message pour chacun et suit les réponses. À utiliser pour « trouve-moi des clients », « prépare ma prospection », « où j'en suis cette semaine ».
 ---
-1. Demande la ville et un ou deux métiers. Commence par rappeler que l'entourage est la meilleure source.
-2. Cherche avec la recherche web. Garde 5 à 10 établissements réels, chacun avec le lien où tu l'as trouvé. Ne note que des informations professionnelles publiques : nom de l'établissement, métier, ville, téléphone ou e-mail professionnel affiché, site. Pas d'information privée sur une personne.
-3. Classe chacun : aucun site trouvé, site daté (dis ce que tu as constaté), ou site correct (écarte-le). « Aucun site trouvé » n'est pas « aucun site » : demande à la personne de vérifier avant de l'écrire.
-4. Présente un tableau : établissement, constat, source, prochaine action. Enregistre-le dans `prospection.csv` si la personne le veut, avec une colonne « ne plus contacter ».
-5. Pour ceux qu'elle choisit, écris un message court : une remarque précise et vraie, une seule proposition, une question facile, son nom et sa ville, et une phrase pour dire que l'on peut refuser. Chaque message est différent.
+Objectif de la méthode : 50 commerces contactés par semaine et une story. `mon_compte` donne le compteur de la semaine, les commerces restants et la fiche publique. Si la fiche n'est pas publiée, propose de la créer d'abord : c'est le lien à donner aux commerces.
 
-La personne relit et envoie elle-même, un par un. N'envoie rien, ne prépare pas d'envoi en masse, n'invente ni client ni résultat, et ne promets pas de place sur Google. Respecte toute demande de ne plus être contacté.
+1. Demande la ville, le métier et combien (20 par défaut). Appelle `trouver_commerces` : `sans_site` ou `a_refaire`. Chaque commerce nouveau est décompté du quota : annonce le nombre avant d'en demander plus de 50.
+2. Si le métier manque dans la source (kiné, avocat…), utilise la recherche web et garde 5 à 10 établissements réels avec leur lien. Seulement des informations professionnelles publiques, rien de privé sur une personne.
+3. Présente un tableau court : établissement, adresse, téléphone, constat. Regroupe par rue pour une tournée à pied : peu de commerces ont un téléphone connu.
+4. Avant d'écrire à un commerce, vérifie sur le web qu'il n'a pas de site. « Sans site connu » n'est pas une preuve. S'il en a un, dis-le et passe au suivant.
+5. Pour ceux que la personne choisit, écris un message court : une remarque précise et vraie, une seule proposition, une question facile, son nom et sa ville, le lien de sa fiche, d'où vient le contact (OpenStreetMap ou la page trouvée) et une phrase pour dire que l'on peut refuser. Chaque message est différent.
+6. Après chaque contact, note la réponse avec `suivre_prospect`. `mes_prospects` redonne la liste et les personnes à rappeler. Un refus définitif devient `oppose` : le commerce n'est plus jamais proposé.
+
+La personne relit et envoie elle-même, un par un. N'envoie rien, ne prépare pas d'envoi en masse, n'invente ni client ni résultat, et ne promets pas de place sur Google.
