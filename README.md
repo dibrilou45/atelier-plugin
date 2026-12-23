@@ -5,7 +5,7 @@ Deux choses, en parlant à Claude :
 - **Mettre en ligne** un site vitrine en une phrase : hébergement, HTTPS, nom de domaine, retour en arrière.
 - **Trouver des clients** : des commerces en France sans site connu ou avec un site à refaire, avec un message prêt pour chacun.
 
-**Dans l'app Claude (Mac ou Windows)**, ouvrez l'onglet Code et collez ce texte :
+**Dans l'app Claude (Mac ou Windows)**, ouvrez l'onglet Code, choisissez **Local** sous la zone de texte (pas Cloud), et collez ce texte :
 
 ```
 Installe le plugin Atelier20 et relie-le à mon compte. Lance ces deux commandes, l'une après l'autre :
@@ -14,7 +14,7 @@ node ~/.claude/plugins/marketplaces/atelier/plugins/atelier-site/scripts/relier.
 La deuxième ouvre une page dans mon navigateur, où je valide moi-même.
 ```
 
-Le plugin ne marche pas dans l'onglet Chat.
+Le plugin ne marche ni dans l'onglet Chat, ni dans une session cloud.
 
 **Dans un terminal**, tapez ceci dans Claude Code (2.1.292 ou plus récent) :
 
