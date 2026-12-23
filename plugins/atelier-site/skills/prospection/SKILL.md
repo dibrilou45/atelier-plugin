@@ -4,6 +4,8 @@ description: Trouve des commerces et cabinets locaux sans site ou avec un site �
 ---
 Objectif de la méthode : 50 commerces contactés par semaine et une story. `mon_compte` donne le compteur de la semaine, les commerces restants et la fiche publique. Si la fiche n'est pas publiée, propose de la créer d'abord : c'est le lien à donner aux commerces.
 
+Formule gratuite (`mon_compte` : Découverte) : les commerces arrivent chaque lundi et la recherche `a_refaire` n'est pas comprise. Quand les crédits sont finis, dis la date des prochains, puis une seule fois que la formule Essentiel existe avec le lien donné par l'outil. N'insiste pas et continue à aider sur les commerces déjà trouvés.
+
 1. Demande la ville, le métier et combien (20 par défaut). Appelle `trouver_commerces` : `sans_site` ou `a_refaire`. Chaque commerce nouveau est décompté du quota : annonce le nombre avant d'en demander plus de 50.
 2. Si le métier manque dans la source (kiné, avocat…), utilise la recherche web et garde 5 à 10 établissements réels avec leur lien. Seulement des informations professionnelles publiques, rien de privé sur une personne.
 3. Présente un tableau court : établissement, adresse, téléphone, constat. Regroupe par rue pour une tournée à pied : peu de commerces ont un téléphone connu.
