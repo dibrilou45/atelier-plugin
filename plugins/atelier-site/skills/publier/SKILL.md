@@ -2,6 +2,8 @@
 name: publier
 description: Vérifie puis met en ligne le site du dossier ouvert. À utiliser pour « publie », « mets en ligne », ou « prépare la publication ».
 ---
+S'il n'y a pas de `contenu.json` dans le dossier, le site n'a pas été fait avec un modèle Atelier20. Il peut quand même être mis en ligne : suis la skill heberger-dossier.
+
 1. Lance `node "${CLAUDE_PLUGIN_ROOT}/scripts/site.mjs" verifier`. S'il y a des erreurs, corrige-les.
 2. Liste en français simple ce qui n'est pas prêt : informations manquantes, téléphone d'exemple, image trop lourde, mentions légales. Demande les vraies valeurs.
 3. Si la personne voulait seulement préparer, arrête-toi là. Sinon, dis quel site part en ligne et obtiens son accord si elle ne vient pas de le donner.
