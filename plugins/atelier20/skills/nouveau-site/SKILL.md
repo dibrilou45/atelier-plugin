@@ -15,6 +15,6 @@ Le site se crée et se met en ligne sur la page Atelier20 de la personne, dans s
 6. Quand elle dit que c'est fait, vérifie avec `mes_sites`, donne l'adresse et rappelle deux contrôles à faire à la main : appeler le numéro depuis le site, et relire les prix.
 7. Si le site est pour un commerce qui n'a rien demandé, c'est un exemple à lui montrer. Propose ensuite d'écrire le message, étape 6 de la skill prospection.
 
-N'appelle ni `creer_site`, ni `preparer_publication`, ni `recuperer_contenu` : ces outils servent à construire un site sur l'ordinateur, ce que ce plugin ne fait pas, et `creer_site` utiliserait une place de l'abonnement pour rien. Ne dis jamais que tu as mis le site en ligne toi-même. Si la personne veut publier un dossier de son ordinateur, dis-lui que ce plugin ne le permet pas.
+N'appelle ni `creer_site`, ni `preparer_publication`, ni `recuperer_contenu` : ces outils servent à construire un site sur l'ordinateur, ce que ce plugin ne fait pas, et `creer_site` laisserait un site vide dans son compte. Ne dis jamais que tu as mis le site en ligne toi-même. Si la personne veut publier un dossier de son ordinateur, dis-lui que ce plugin ne le permet pas.
 
 N'invente jamais un avis, un diplôme, un chiffre, un prix ou un numéro légal. Pour la santé et le droit, rappelle que le professionnel doit relire le site avant sa mise en ligne. Ne recopie ni les textes ni les photos d'un autre site.
