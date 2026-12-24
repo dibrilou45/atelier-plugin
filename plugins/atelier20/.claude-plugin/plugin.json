@@ -1,0 +1,27 @@
+{
+  "name": "atelier20",
+  "displayName": "Atelier20",
+  "version": "1.0.0",
+  "description": "Trouve des commerces sans site en France, prépare leur site sur Atelier20 et vous aide à le vendre",
+  "author": {
+    "name": "Twenty Consultancy"
+  },
+  "homepage": "https://atelier20.io",
+  "repository": "https://github.com/dibrilou45/atelier-plugin",
+  "documentationUrl": "https://atelier20.io/llms.txt",
+  "supportUrl": "https://app.atelier20.io/aide",
+  "privacyPolicyUrl": "https://app.atelier20.io/confidentialite",
+  "termsOfServiceUrl": "https://app.atelier20.io/conditions",
+  "icon": "./.claude-plugin/icon.png",
+  "keywords": ["website", "hosting", "landing-page", "leads", "prospecting", "local-business", "france"],
+  "license": "SEE LICENSE IN LICENSE",
+  "userConfig": {
+    "cle": {
+      "type": "string",
+      "title": "Votre clé Atelier20",
+      "description": "Créez-la sur app.atelier20.io, page Mon compte, partie terminal, puis collez-la ici",
+      "sensitive": true,
+      "required": true
+    }
+  }
+}
