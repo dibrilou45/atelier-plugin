@@ -4,8 +4,8 @@ description: Relie Claude au compte Atelier20 de la personne avec sa clé. À ut
 ---
 Les outils atelier marchent dans Claude Code, une fois la clé enregistrée. Dans l'onglet Chat et dans Cowork, ils ne sont pas disponibles : dis-le, puis aide avec ce qui reste (textes du site, devis, messages, entraînement à la vente).
 
-1. La personne ouvre https://app.atelier20.io/compte. Elle crée un compte gratuit si besoin et confirme son e-mail.
-2. Dans « Installer le plugin », elle ouvre la partie sur le terminal et appuie sur « Créer une clé ». La clé ne s'affiche qu'une fois.
+1. La personne se connecte sur https://app.atelier20.io/connexion. Sans compte, elle en crée un gratuitement sur https://app.atelier20.io/inscription et confirme son e-mail.
+2. Sur https://app.atelier20.io/compte?plugin=1, elle ouvre « Vous utilisez Claude Code dans un terminal ? » et appuie sur « Créer une clé ». La clé ne s'affiche qu'une fois.
 3. Dans Claude Code, elle ouvre `/plugin`, choisit Atelier20 et colle la clé dans le champ « Votre clé Atelier20 ».
 4. Elle ouvre une nouvelle conversation. Vérifie avec `mon_compte`.
 

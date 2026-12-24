@@ -9,15 +9,15 @@ Atelier20 aide à créer et vendre des sites vitrines à des commerces en France
 
 ## Commencer
 
-1. Créez un compte gratuit sur [atelier20.io](https://atelier20.io), sans carte bancaire, et confirmez votre e-mail.
-2. Dans [Mon compte](https://app.atelier20.io/compte), créez une clé, puis donnez-la à Claude Code quand il la demande.
+1. Créez un [compte gratuit](https://app.atelier20.io/inscription), sans carte bancaire, et confirmez votre e-mail.
+2. Dans [Mon compte](https://app.atelier20.io/compte?plugin=1), ouvrez « Vous utilisez Claude Code dans un terminal ? », créez une clé, puis donnez-la à Claude Code quand il la demande.
 3. Dites « Trouve 10 restaurants sans site à Paris 13 ».
 
 ## Où ça marche
 
 La recherche de commerces, le suivi et les actions sur vos sites marchent dans Claude Code, qui garde votre clé. Dans l'onglet Chat et dans Cowork, seuls les conseils, les textes et les documents de vente sont disponibles.
 
-Les formules et leurs limites sont sur [la page des prix](https://atelier20.io/#offres).
+Les offres et leurs limites sont sur [la page des offres](https://app.atelier20.io/compte).
 
 ## Ce que le plugin contient et envoie
 

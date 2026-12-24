@@ -19,7 +19,7 @@
     "cle": {
       "type": "string",
       "title": "Votre clé Atelier20",
-      "description": "Créez-la sur app.atelier20.io, page Mon compte, puis collez-la ici",
+      "description": "Créez-la sur app.atelier20.io, page Mon compte, partie terminal, puis collez-la ici",
       "sensitive": true,
       "required": true
     }
